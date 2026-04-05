@@ -8,7 +8,7 @@ To use this script without ever touching a terminal, create a custom template in
 
 1. Go to **Templates** in RunPod and click **New Template**.
 2. **Template Name:** `LTX 2.3 Auto-Installer` (or whatever you prefer)
-3. **Container Image:** `runpod/pytorch:2.4.0-py3.11-cuda12.1.0-devel-ubuntu22.04`
+3. **Container Image:** `runpod/pytorch:2.4.0-py3.11-cuda12.4.1-devel-ubuntu22.04`
 4. **Container Disk:** `100 GB`
 5. **Volume Disk:** `100 GB`
 6. **Exposed HTTP Ports:** `8188`
